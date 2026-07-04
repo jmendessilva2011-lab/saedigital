@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sae Mobile</string>
+    <string name="webview_device_id_provider_authority">com.saedigital.app.device_id</string>
+</resources>
